@@ -267,10 +267,3 @@ Example use cases include:
 # 📜 License
 
 This project is intended for educational, research, and portfolio purposes.
-
----
-
-## 👨‍💻 Author
-
-**Bharat Opportunity Index (BOI)**  
-An AI-powered Decision Intelligence Platform for data-driven district development.
