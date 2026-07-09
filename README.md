@@ -248,12 +248,6 @@ Example use cases include:
 
 ---
 
-# 📷 Dashboard Preview
-
-> *(Add screenshots here after deployment.)*
-
----
-
 # ⭐ Key Skills Demonstrated
 
 - Data Engineering
